@@ -12,4 +12,13 @@ Welcome to the QRCode wiki!
 
 # Meeting Minutes
 
-- [12-Feb-2022](wiki/12 Feb 2022)
+- [[Feb 12, 2022|12 Feb 2022]]
+
+# Project Milestones
+- Part 1
+  - [[Team| https://github.com/CMPUT301W22T30/QRCode/blob/main/doc/team.txt]]
+- Part 2
+  - [[Backlog|Part2 Backlog ]]
+  - [[Storyboard| ]]
+  - [[CRC card|]]
+  

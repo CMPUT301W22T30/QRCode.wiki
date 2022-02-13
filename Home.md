@@ -19,6 +19,6 @@ Welcome to the QRCode wiki!
   - [[Team| https://github.com/CMPUT301W22T30/QRCode/blob/main/doc/team.txt]]
 - Part 2
   - [[Backlog|Part2 Backlog ]]
-  - [[Storyboard| ]]
-  - [[CRC card|]]
+  - [[Storyboard|Part2 StoryBoard ]]
+  - [[CRC card|Part2 CRC]]
   

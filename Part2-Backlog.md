@@ -26,7 +26,6 @@
 - US 01.07.01
 ![image](https://user-images.githubusercontent.com/74847239/153776845-77fece0a-f139-4677-93f0-75880e94cfcc.png)
 
-
 # Game QR Codes
 - US 02.01.01
 ![image](https://user-images.githubusercontent.com/74847239/153776923-434a553a-db1a-488d-a00c-b67f58f70eb2.png)
@@ -39,11 +38,18 @@
 - US 02.05.01
 ![image](https://user-images.githubusercontent.com/74847239/153777048-c1b5b74d-eb6b-4e04-9681-930d4775109f.png)
 
-
-
 # Player QR Codes
+- US 03.01.01
+![image](https://user-images.githubusercontent.com/74847239/153777095-7e739078-e886-44c3-8b3c-35f9bca9b923.png)
+- US 03.02.01
+![image](https://user-images.githubusercontent.com/74847239/153777115-7005dc20-36b5-4f30-92d3-261c708b81ab.png)
 
 # Player profile
+- US 04.01.01
+![image](https://user-images.githubusercontent.com/74847239/153777205-8427f315-49f3-4a7d-8814-cd15a9543d40.png)
+![image](https://user-images.githubusercontent.com/74847239/153777221-61236608-1f6e-4b51-861d-99df713284af.png)
+- US 04.02.01
+![image](https://user-images.githubusercontent.com/74847239/153777243-344c8e9d-9dbd-4f59-84b2-a9b9a9e5f720.png)
 
 # Searching
 

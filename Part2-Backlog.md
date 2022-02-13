@@ -73,5 +73,15 @@
 ![image](https://user-images.githubusercontent.com/74847239/153777441-d13a00dd-4ae2-49b3-ad61-8f924f9e44cc.png)
 
 # Privacy
+- US 08.01.01
+![image](https://user-images.githubusercontent.com/74847239/153777500-e219699d-c384-47cb-9d57-6ea71522e222.png)
+- US 08.02.01
+![image](https://user-images.githubusercontent.com/74847239/153777520-bd68161f-c85f-4e1c-af52-04a971f7dac1.png)
 
 # Owner
+- US 09.01.01
+![image](https://user-images.githubusercontent.com/74847239/153777533-cb9ad319-e8a4-4333-bbd2-48e134259e83.png)
+- US 09.02.01
+![image](https://user-images.githubusercontent.com/74847239/153777547-8a19a052-307f-4ead-bf11-c35dc2669722.png)
+- US 09.03.01
+![image](https://user-images.githubusercontent.com/74847239/153777552-0d2563a0-c39a-4f12-89a1-26dfc31017d8.png)

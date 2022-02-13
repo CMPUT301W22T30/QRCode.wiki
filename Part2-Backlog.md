@@ -29,6 +29,7 @@
 # Game QR Codes
 - US 02.01.01
 ![image](https://user-images.githubusercontent.com/74847239/153776923-434a553a-db1a-488d-a00c-b67f58f70eb2.png)
+![image](https://user-images.githubusercontent.com/74847239/153777273-01f7c20a-08af-4f55-b8af-a76a8996223e.png)
 - US 02.02.01
 ![image](https://user-images.githubusercontent.com/74847239/153776962-2b5dc12a-a627-4807-8932-d74407af7136.png)
 - US 02.03.01
@@ -52,10 +53,24 @@
 ![image](https://user-images.githubusercontent.com/74847239/153777243-344c8e9d-9dbd-4f59-84b2-a9b9a9e5f720.png)
 
 # Searching
+- US 05.01.01
+![image](https://user-images.githubusercontent.com/74847239/153777303-d37480f0-75b0-453b-85d5-3ca28990772c.png)
+- US 05.02.01
+![image](https://user-images.githubusercontent.com/74847239/153777311-45a99c22-10e7-4421-a95f-0c0f9e70b11d.png)
 
 # Location
+- US 06.01.01
+![image](https://user-images.githubusercontent.com/74847239/153777330-d082ed80-e938-4c17-a4b0-0a3839804b65.png)
 
 # Scoring
+- US 07.01.01
+![image](https://user-images.githubusercontent.com/74847239/153777354-0b3d7e2a-53f3-40cf-a233-8cb0d5747219.png)
+- US 07.02.01
+![image](https://user-images.githubusercontent.com/74847239/153777366-5f4fb37b-7150-4050-b6c7-8649ba2f550e.png)
+- US 07.03.01
+![image](https://user-images.githubusercontent.com/74847239/153777380-757f2c5c-5954-4543-8fc7-7ab298cf190f.png)
+- US 07.04.01
+![image](https://user-images.githubusercontent.com/74847239/153777441-d13a00dd-4ae2-49b3-ad61-8f924f9e44cc.png)
 
 # Privacy
 

@@ -14,7 +14,8 @@
 - US 01.01.01
 ![image](https://user-images.githubusercontent.com/60806364/153774362-00714ef0-2839-4976-af09-0d4bee376d8c.png)
 - US 01.02.01
-![image](https://user-images.githubusercontent.com/74847239/153775915-1c92dc5e-25ba-41ae-a61d-0ba12c8fe6c2.png)
+![image](https://user-images.githubusercontent.com/74847239/153776636-1d667d17-f574-4c95-825c-f4155f0f75d7.png)
+
 
 
 # Game QR Codes

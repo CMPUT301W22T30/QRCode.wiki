@@ -12,4 +12,4 @@ Welcome to the QRCode wiki!
 
 # Meeting Minutes
 
-- 12-Feb-2022
+- [12-Feb-2022](wiki/12 Feb 2022)

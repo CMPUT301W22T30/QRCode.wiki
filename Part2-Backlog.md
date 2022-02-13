@@ -28,6 +28,12 @@
 
 
 # Game QR Codes
+- US 02.01.01
+![image](https://user-images.githubusercontent.com/74847239/153776923-434a553a-db1a-488d-a00c-b67f58f70eb2.png)
+- US 02.02.01
+![image](https://user-images.githubusercontent.com/74847239/153776962-2b5dc12a-a627-4807-8932-d74407af7136.png)
+
+
 
 # Player QR Codes
 

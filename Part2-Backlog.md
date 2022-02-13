@@ -15,7 +15,16 @@
 ![image](https://user-images.githubusercontent.com/60806364/153774362-00714ef0-2839-4976-af09-0d4bee376d8c.png)
 - US 01.02.01
 ![image](https://user-images.githubusercontent.com/74847239/153776636-1d667d17-f574-4c95-825c-f4155f0f75d7.png)
-
+- US 01.03.01
+![image](https://user-images.githubusercontent.com/74847239/153776694-ccae5f68-1f22-41a8-ab45-353466ddb8c7.png)
+- US 01.04.01
+![image](https://user-images.githubusercontent.com/74847239/153776718-b8e9d03a-984e-4d48-af83-5ac1b05442d8.png)
+- US 01.05.01
+![image](https://user-images.githubusercontent.com/74847239/153776731-2f04f9df-435a-4301-94e1-5b57ee79938f.png)
+- US 01.06.01
+![image](https://user-images.githubusercontent.com/74847239/153776806-b8a610fa-de6c-41f0-8014-fb9bdbe91942.png)
+- US 01.07.01
+![image](https://user-images.githubusercontent.com/74847239/153776845-77fece0a-f139-4677-93f0-75880e94cfcc.png)
 
 
 # Game QR Codes

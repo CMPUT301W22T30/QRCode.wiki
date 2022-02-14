@@ -4,9 +4,9 @@
 - The entire team created the issues in group session dividing the work equally
 
 ## CRC Card
-![CRC T30 Final-1](https://user-images.githubusercontent.com/94428662/153785298-45e85c53-7170-493a-a4a4-8f6c8b2cc65c.png)
-![CRC T30 Final-2](https://user-images.githubusercontent.com/94428662/153785319-e3c61cbc-8116-471f-bead-50622f1299bf.png)
-![CRC T30 Final-3](https://user-images.githubusercontent.com/94428662/153785337-62bee11d-7fdd-4b1b-a300-d5950aab2db7.png)
-![CRC T30 Final-4](https://user-images.githubusercontent.com/94428662/153785347-9e38d203-219f-475d-aac1-d6cd10c3bd93.png)
+![CRC T30-1](https://user-images.githubusercontent.com/94428662/153807097-5b81568c-956c-42a4-836b-25b9d7044003.png)
+![CRC T30-2](https://user-images.githubusercontent.com/94428662/153807117-23179764-7f48-4f48-90b0-4707e6f192ce.png)
+![CRC T30-3](https://user-images.githubusercontent.com/94428662/153807131-6c029abb-0e01-4915-9a42-230cb5079f1e.png)
+![CRC T30-4](https://user-images.githubusercontent.com/94428662/153807172-00690766-a47a-4a3a-ac75-fa957323ccc1.png)
 
 

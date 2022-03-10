@@ -6,6 +6,10 @@
 
 ## Model
 ![image](https://user-images.githubusercontent.com/94428662/157625076-609a15c5-e759-4721-8c2d-3870a7c7ae65.png)
+![image](https://user-images.githubusercontent.com/94428662/157625338-6a9f1b80-75c1-41cc-94d0-29d80f309379.png)
+![image](https://user-images.githubusercontent.com/94428662/157625411-cab6cfd0-cc8a-417c-a7c2-2b692d5275d8.png)
+![image](https://user-images.githubusercontent.com/94428662/157625464-ffcbb079-de3b-40a9-b57a-9e6ff6683f10.png)
+
 
 ## View
 

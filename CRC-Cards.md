@@ -12,6 +12,9 @@
 
 
 ## View
+![image](https://user-images.githubusercontent.com/94428662/157760773-9fff5bad-7ff6-4bf5-9ab4-18899e660f76.png)
+![image](https://user-images.githubusercontent.com/94428662/157760896-1c9f51f2-22b4-4987-ba5b-96fd8d07b3ff.png)
+![image](https://user-images.githubusercontent.com/94428662/157760946-febdf8a0-a4c1-4399-b4f2-59de40db1095.png)
 
 
 ## Controller

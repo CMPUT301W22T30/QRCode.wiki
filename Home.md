@@ -23,7 +23,7 @@ Welcome to the QRCode wiki!
 - Part 2
   - [[Backlog|Part2 Backlog ]]
   - [[Storyboard|Part2 StoryBoard ]]
-  - [[CRC card|Part2 CRC]]
+  - [[CRC Cards|Part2 CRC]]
 - Part 3
   - [[Backlog|Part3 Backlog ]]
   - [[Storyboard|Part3 StoryBoard ]]

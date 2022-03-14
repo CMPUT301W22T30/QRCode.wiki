@@ -1,0 +1,1 @@
+[Javadoc](https://github.com/CMPUT301W22T30/QRCode/tree/main/doc/javadoc)

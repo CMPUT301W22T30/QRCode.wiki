@@ -29,3 +29,5 @@ Welcome to the QRCode wiki!
   - [[Storyboard|Part3 StoryBoard ]]
   - [[CRC card|Part3 CRC]]
   - [[UML|Part3 UML]]
+  - [[Javadoc|Javadoc]]
+

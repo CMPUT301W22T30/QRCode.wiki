@@ -16,6 +16,8 @@ Welcome to the QRCode wiki!
 - [[Feb 25, 2022| 25 Feb 2022]]
 - [[March 4, 2022| 4 Mar 2022]]
 - [[March 11, 2022| 11 Mar 2022 ]]
+- [[March 25, 2022| 25 Mar 2022 ]]
+- [[March 30, 2022| 30 Mar 2022 ]]
 
 # Project Milestones
 - Part 1
@@ -30,4 +32,9 @@ Welcome to the QRCode wiki!
   - [[CRC card|Part3 CRC]]
   - [[UML|Part3 UML]]
   - [[Javadoc|Javadoc]]
-
+- Part 4
+  - [[Backlog|Part4 Backlog ]]
+  - [[Storyboard|Part4 StoryBoard ]]
+  - [[CRC card|Part4 CRC]]
+  - [[UML|Part4 UML]]
+  - [[Javadoc|Javadoc]]

@@ -5,9 +5,11 @@
 - The entire team created the issues in group sessions, diving the work equally
 
 ## Storyboard
-![UserInterfaceV3](https://user-images.githubusercontent.com/74847239/161406698-655663ef-6951-41b4-8f00-77e7a56a4e03.png)
+![UserInterfaceV3](https://user-images.githubusercontent.com/74847239/161450839-35f89e51-c647-4f05-96b5-62a11070904d.png)
+
 
 
 
 ## Storyboard without arrows
-![UserInterfaceV3WithoutArrow](https://user-images.githubusercontent.com/74847239/161406705-25fe1107-cbd9-4c96-9539-26fab57f7c2f.png)
+![UserInterfaceV3WithoutArrow](https://user-images.githubusercontent.com/74847239/161450852-d96b7ada-7781-4f1c-a9dd-0851cb1b7abc.png)
+
